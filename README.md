@@ -44,3 +44,8 @@
 - [x] isnt it ironic - Denis + 3
 - [x] k nearest neighbors - Denis + 3
 - [ ] naive bayes
+
+## Week 8
+
+- [x] miniaturization - Denis + 3
+- [ ] metric correlation
