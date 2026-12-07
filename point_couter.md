@@ -6,7 +6,7 @@
 
 ## Oleksandr
 
-- 23/35
+- 26/35
 
 ## Kyrylo
 
