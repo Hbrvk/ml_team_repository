@@ -43,9 +43,14 @@
 
 - [x] isnt it ironic - Denis + 3
 - [x] k nearest neighbors - Denis + 3
-- [ ] naive bayes
+- [x] naive bayes - Kyrylo + 3
 
 ## Week 8
 
 - [x] miniaturization - Denis + 3
 - [x] metric correlation - ALex + 3
+
+## Week 9
+
+- [x] decision_tree - Kyrylo + 4
+- [x] random_forest - Kyrylo + 3
