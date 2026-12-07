@@ -48,4 +48,4 @@
 ## Week 8
 
 - [x] miniaturization - Denis + 3
-- [ ] metric correlation
+- [x] metric correlation - ALex + 3
