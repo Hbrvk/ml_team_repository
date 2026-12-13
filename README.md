@@ -59,3 +59,9 @@
 
 - [x] human_activity - Denis + 2
 - [ ] gradient_boosting
+
+# Week 11
+
+- [ ] kmeans - Denis
+- [x] pca - Denis + 3
+- [ ] nli
