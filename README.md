@@ -54,3 +54,8 @@
 
 - [x] decision_tree - Kyrylo + 4
 - [x] random_forest - Kyrylo + 3
+
+# Week 10
+
+- [x] human_activity - Denis + 2
+- [ ] gradient_boosting

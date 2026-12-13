@@ -2,7 +2,7 @@
 
 ## Denis
 
-- 27/35
+- 29/35
 
 ## Oleksandr
 
