@@ -62,6 +62,6 @@
 
 # Week 11
 
-- [ ] kmeans - Denis
+- [x] kmeans - Denis + 3
 - [x] pca - Denis + 3
 - [ ] nli
